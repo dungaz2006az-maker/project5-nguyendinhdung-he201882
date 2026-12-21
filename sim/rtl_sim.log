@@ -1,0 +1,18 @@
+VCD info: dumpfile sim/risc8_soc.vcd opened for output.
+==================================================
+       P5 RISC8 AXI4-Lite/APB SoC VERIFICATION    
+==================================================
+Cycles: 81 | Stalls: 38 | Flushes: 0
+[PASS] CPU halted cleanly
+[PASS] Forwarding test R3 = 0x35
+[PASS] Load-Use stall & RAM read/write R5 = 0x45
+[PASS] APB GPIO out = 0x5A
+[PASS] GP Timer PWM & IRQ asserted
+[PASS] SAR ADC conversion = 0xa6 & BCD = 0x166
+[PASS] APB UART TX transmitted 'A' (0x41)
+[PASS] Unmapped address 0xF000 triggered SLVERR & bus_err
+[PASS] AXI4-Lite & APB Protocol Checker: 0 errors
+==================================================
+RESULT: ALL RTL TESTS PASSED!
+==================================================
+tb/soc_tb.v:185: $finish called at 3055000 (1ps)

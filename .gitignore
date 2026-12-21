@@ -1,16 +1,6 @@
 runs/
-results/
-*.gds
-*.oas
-*.odb
-*.def
-*.spef
-*.sdf
 *.vcd
-*.fst
 *.vvp
-*.lxt
-*.lxt2
+*.fst
 __pycache__/
-*.log
 .DS_Store
